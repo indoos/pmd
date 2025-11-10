@@ -1373,6 +1373,7 @@
 
     <modules>
         <module>pmd-apex</module>
+        <module>pmd-cobol</module>
         <module>pmd-coco</module>
         <module>pmd-core</module>
         <module>pmd-cpp</module>
